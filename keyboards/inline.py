@@ -7,7 +7,7 @@ def users_inline(users):
         keyboards.append([InlineKeyboardButton(text=f"{user["name"]} {user["surename"]}({user["role"]})",callback_data=f"user_{user["id"]}")])
     
     return InlineKeyboardMarkup(inline_keyboard=keyboards)
-
+яяя
 def user_action(user_id):
     return InlineKeyboardMarkup(
         inline_keyboard=[
